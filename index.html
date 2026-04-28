@@ -1,1 +1,43 @@
-hello world
+happybirthday/
+const CONFIG = {
+  name: "ataa",
+  music: "./music/hbd.mpeg",
+
+  colors: {
+    primary: "#f472b6",
+    accent: "#60a5fa",
+    dark:  { background: "#0f172a", text: "#f1f5f9" },
+    light: { background: "#fafaf9", text: "#1e293b" },
+  },
+  defaultMode: "dark",
+
+  sections: [
+    { type: "greeting", title: "Halo", subtitle: "Ini spesial untukmu!" },
+    { type: "countdown", from: 3, goText: "🎉" },
+    { type: "announcement", text: "Selamat Ulang Tahun!! 🎂" },
+    {
+      type: "chatbox",
+      message: "Semoga panjang umur, sehat selalu, dan semua harapanmu tercapai!",
+      buttonText: "Kirim",
+    },
+    {
+      type: "quote",
+      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
+      author: "Oprah Winfrey",
+    },
+    { type: "stars", count: 40 },
+    { type: "balloons", count: 25 },
+    {
+      type: "profile",
+      wishTitle: "Happy Birthday!",
+      wishText: "Semoga tahun ini penuh kebahagiaan!",
+    },
+    { type: "fireworks", count: 24 },
+    { type: "confetti", count: 9 },
+    {
+      type: "closing",
+      text: "Semoga kamu suka ya!",
+      replayText: "Klik untuk menonton lagi.",
+    },
+  ],
+};
