@@ -1,43 +1,60 @@
-happybirthday/
 const CONFIG = {
-  name: "ataa",
-  music: "./music/hbd.mpeg",
+  name: "Ata",
+  photo: "./img/ata.jpg", // optional, bisa kosong kalau ga ada
+  music: "./music/music.mp3",
 
   colors: {
-    primary: "#f472b6",
-    accent: "#60a5fa",
-    dark:  { background: "#0f172a", text: "#f1f5f9" },
-    light: { background: "#fafaf9", text: "#1e293b" },
+    primary: "#f5c2e7",
+    accent: "#cdd6f4",
+    dark:  { background: "#11111b", text: "#f5e0dc" },
+    light: { background: "#f8f9fa", text: "#1e1e2e" },
   },
-  defaultMode: "dark",
+  defaultMode: "light",
 
   sections: [
-    { type: "greeting", title: "Halo", subtitle: "Ini spesial untukmu!" },
-    { type: "countdown", from: 3, goText: "🎉" },
-    { type: "announcement", text: "Selamat Ulang Tahun!! 🎂" },
+
+    // PAGE 1
+    {
+      type: "greeting",
+      title: "ata birthday!! 🎂",
+      subtitle: "klik dulu ya…",
+    },
+
+    // PAGE 2
+    {
+      type: "announcement",
+      text: "ciee udah 19 tahun 😏",
+    },
+
+    // PAGE 3 (tiup lilin vibes)
+    {
+      type: "countdown",
+      from: 1,
+      goText: "🎂 tiup lilin dulu yaa 🕯️",
+    },
+
+    // PAGE 4 (PESAN UTAMA)
     {
       type: "chatbox",
-      message: "Semoga panjang umur, sehat selalu, dan semua harapanmu tercapai!",
-      buttonText: "Kirim",
+      message: `hiiiii happy birthday ataaa, omggg sweet 19!!! 😯 semoga semua hal baik dateng ke kamu, semua yang kamu usahain tercapai, dan kamu selalu bahagia.
+
+aku juga mau bilang makasih yaa untuk semuanya selama ini. aku selalu bangga banget sama apapun pencapaian kamu, apalagi sekarang kamu udah mulai fokus sama real life kamu. bener-bener proud of u.
+
+hadiah ulang tahun nya lepas dari aku yaaa??? bukan karena siapa yang salah, tapi karena kita sama-sama belum siap relationship. dan aku gamau ada di situasi yang sama lagi untuk kedua kalinya, jadi aku milih buat lepasin semuanya.😃
+
+aku tetap doain yang terbaik buat kamu. jaga diri baik-baik yaa, kurangin begadang tamm, dan semoga nanti kamu bertemu dengan orang tepat yang bisa sama-sama komunikasi dengan baik ama kamu yaa!
+
+happy failed 4 month or maybe 6 month?? nvm, be happy!!
+
+paipaii tamtam 👋🏻`,
+      buttonText: "lanjut",
     },
-    {
-      type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
-    },
-    { type: "stars", count: 40 },
-    { type: "balloons", count: 25 },
-    {
-      type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "Semoga tahun ini penuh kebahagiaan!",
-    },
-    { type: "fireworks", count: 24 },
-    { type: "confetti", count: 9 },
+
+    // ENDING
     {
       type: "closing",
-      text: "Semoga kamu suka ya!",
-      replayText: "Klik untuk menonton lagi.",
+      text: "udah itu aja… jaga diri ya 🤍",
+      replayText: "klik kalau mau lihat lagi",
     },
   ],
 };
